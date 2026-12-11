@@ -1,3 +1,16 @@
+yserver (1.10.0-1) unstable; urgency=medium
+
+  * New upstream release 1.10.0.
+    - Input grabs and their Enter/Leave and focus events follow Xorg.
+    - XKB detectable auto-repeat per client.
+    - The access control layer checks resources, properties and events.
+    - GLX on macOS and Windows, for GL clients over ssh -X.
+    - xrandr --newmode/--addmode, and per-output DPI in RANDR.
+    - VidMode gamma; Wine starts.
+    - DRI3 and a rootless mode without a KMS card.
+
+ -- Jos Dehaes <jos.dehaes@gmail.com>  Fri, 11 Dec 2026 12:00:00 +0100
+
 yserver (1.9.0-1) unstable; urgency=medium
 
   * New upstream release 1.9.0.

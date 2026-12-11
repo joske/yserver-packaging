@@ -29,7 +29,7 @@
 %global crate_name yserver
 
 Name:           yserver
-Version:        1.9.0
+Version:        1.10.0
 Release:        1%{?dist}
 Summary:        A modern X11 server written from scratch in Rust (DRM/KMS + Vulkan)
 
@@ -188,6 +188,13 @@ rm -f %{buildroot}%{_docdir}/%{name}/LICENSE
 # so no package should claim ownership of it.
 
 %changelog
+* Fri Dec 11 2026 Jos Dehaes <jos.dehaes@gmail.com> - 1.10.0-1
+- New upstream release 1.10.0: input grabs and their Enter/Leave and focus
+  events follow Xorg; XKB detectable auto-repeat; the access control layer
+  checks resources, properties and events; GLX on macOS and Windows;
+  xrandr --newmode/--addmode and per-output DPI; VidMode gamma; Wine starts;
+  DRI3 and rootless mode without a KMS card
+
 * Thu Nov 05 2026 Jos Dehaes <jos.dehaes@gmail.com> - 1.9.0-1
 - New upstream release 1.9.0: window operations much faster on slow machines;
   compositors that Present their own buffers get them flipped instead of
